@@ -3,7 +3,7 @@ From our team's research including questionnaire, interviews and so on. Our team
 
 ## Users' Demand and Solutions
 ### 1. Communicate naturally. Looking down at mobile phones may interrupt communication and cause embarrassment.
-**Solutions: **
+**Solutions:**
 
   a. Use voice prompt or some other functions to help them communicating with foreign people without looking down at mobile phones.
 
