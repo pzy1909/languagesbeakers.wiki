@@ -1,6 +1,5 @@
 ## General Result and Target User
-
-    Form our team's research including questionnaire, interviews and so on. Our team found that language barrier is an important obstacle when people traveling abroad. And after the negotiation within our team, we decided to develop an application on mobile devices to help Chinese people to overcome the language barrier while traveling abroad. So our target user is Chinese people who love travelling but can not speak local language.
+Form our team's research including questionnaire, interviews and so on. Our team found that language barrier is an important obstacle when people traveling abroad. And after the negotiation within our team, we decided to develop an application on mobile devices to help Chinese people to overcome the language barrier while traveling abroad. So our target user is Chinese people who love travelling but can not speak local language.
 
 ## Users' Demand and Solutions
 1. Communicate naturally. Looking down at mobile phones may interrupt communication and cause embarrassment.
