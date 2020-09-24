@@ -3,7 +3,7 @@ From our team's research including questionnaire, interviews and so on. Our team
 
 ## Users' Demand and Solutions
 ### 1. Communicate naturally. Looking down at mobile phones may interrupt communication and cause embarrassment.
-****Solutions:**** 
+**Solutions: **
 
   a. Use voice prompt or some other functions to help them communicating with foreign people without looking down at mobile phones.
 
@@ -13,13 +13,13 @@ From our team's research including questionnaire, interviews and so on. Our team
 
 ### 2. Express their meaning completely. When users speaking an unfamiliar language, they always can not express their meaning completely.
 
-****Solutions: ****
+**Solutions:**
 
   a. That problem can also be solved by a real-time translation function.
 
 ### 3. Build confidence in communicating with foreigners.
 
-****Sloutions: ****
+**Sloutions:**
 
   a. Our application will provide some wallpaper for users' mobile devices which contain some words of encouragement. That will help users to build confidence.
 
