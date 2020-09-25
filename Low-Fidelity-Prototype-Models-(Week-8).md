@@ -36,13 +36,13 @@ There is a solution to solve this problem.
 **_Iteration 1_**
 
 In the beginning, four of us have a meeting to talk about the sketch of the application.
-!image
+![](I1.png)
 
 We will have a initial interface which should be a “courage wallpaper” for users. For new user, as the first time to use our device, it need to have a process for login part. User should choose their intereted language package to download. After that, our main page is about the physical device that mask connection. The reason to make this page be a main page is application is not a key part in this design. Application is a auxiliary equipment. And we also have some functions as the "store" about language package which could be download.
 
 **_Iteration 2_**
 
 After we made a clear division of labor in our group, two of us design a low Fidelity Prototype Model in XD.
-!image
+![](I2.png)
 
 
