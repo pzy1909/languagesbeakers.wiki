@@ -65,7 +65,7 @@ Testers: What other functions do you expect from this application?
 
 User: Not really.
 
-### 1.Part 2 Test 2
+### 2.Part 2 Test 2
 
 **Subject age:** 53
 
@@ -111,7 +111,7 @@ Tester: Do you think this application will make you more confident to talk with 
 
 User: I think it can.
 
-### 1.Part 2 Test 3
+### 3.Part 2 Test 3
 
 **Subject age:** 24
 
@@ -172,7 +172,7 @@ Testers: Do you think this application will make you more confident to talk with
 
 User: I will use it if you make it.
 
-### 1.Part 2 Test 4
+### 4.Part 2 Test 4
 
 **Subject age:** 24
 
@@ -238,7 +238,7 @@ Testers: What other functions do you expect from this application?
 
 User: this is enough.
 
-### 1.Part 2 Test 5
+### 5.Part 2 Test 5
 
 **Subject age:** 24
 
