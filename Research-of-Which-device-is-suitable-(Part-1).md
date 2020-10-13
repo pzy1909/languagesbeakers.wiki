@@ -50,8 +50,11 @@ The walkthrough for the users mainly aims to test where might cause the confusio
 Our team will give participants tasks that they need to complete in the prototype we sent to them. And they will tell us about what thay are thinking while they were interacting with the prototype.
 
 The three tasks:
+
 1.Start translating
+
 2.Choose the language  for traveling to Brisbane
+
 3.Increase the device output volume. 
 
 ### Task 3: Interview
