@@ -13,17 +13,28 @@ Then We will provide scripts and let our pariticipants follow the script to star
 
 ### The Role-play Script
 - Excuse me? Do you know how I can go to the University of Queensland?
+
 (打扰一下。你知道怎么去昆士兰大学吗?)
+
 - You can choose a bus or just walk if you don’t have a bus card. It’s not far away from here.
+
 (你可以坐公交车。如果你没有公交卡的话可以走路。离得不远)
+
 - I haven’t got a bus card. Can you show me the way I can walk to the university?
+
 (我还没买公交卡。你能告诉我怎么走去大学吗)
+
 - Sure. Just follow this road in this direction for about 10 minutes. You will see the sign of the university.
+
 (当然。就沿着这条路走十分钟。你会看见大学的标志)
+
 - Thank you.
+
 (谢谢)
 - You are welcome.
+
 (不用谢)
+
 
 
  
