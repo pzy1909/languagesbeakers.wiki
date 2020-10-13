@@ -36,6 +36,10 @@ Then We will provide scripts and let our pariticipants follow the script to star
 
 - (不用谢)
 
+## The Photos During Test Process
+Participants testing the mask
+[img]https://i.imgur.com/0aR9ZrM.jpg[/img]
+
 
 
  
