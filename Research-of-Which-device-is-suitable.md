@@ -46,21 +46,24 @@ Then We will provide scripts and let our pariticipants follow the script to star
 ### Participants testing the necklace
 ![img](https://i.imgur.com/tj9uroc.jpg)
 
+### Task 2: Walkthrough and think aloud
+The walkthrough for the users mainly aims to test where might cause the confusion to the users. 
 
- 
+Our team will give participants tasks that they need to complete in the prototype we sent to them. And they will tell us about what thay are thinking while they were interacting with the prototype.
+
+The three tasks:
+1.Start translating
+2.Choose the language  for traveling to Brisbane
+3.Increase the device output volume. 
+
+### Task 3: Interview
+After participants testing our prototype. Our team asked them some questions in a short interview.
+
+The detailed process of questions and answers are recorded in another wiki article named Task1 interview record.
 
 
-
-
-
-
-
-
-
-
-
-
-From our group's research, our group members choose three kind of devices to do some tests. And we collect feedbacks from all our interviewees and participamts.
+From this part of the test, our group members collect feedbacks from all our interviewees and participamts.
+Then I have a summarize of their feelings about using three different kind of devices. That is about our participants' attitude to the divece and what reason they like or dislike it.
 
 ## 1. The Mask
 Most users do not like masks. According to their feedbacks, our group has a conclusion about their advices:
