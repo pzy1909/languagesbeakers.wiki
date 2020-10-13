@@ -38,7 +38,7 @@ Then We will provide scripts and let our pariticipants follow the script to star
 
 ## The Photos During Test Process
 Participants testing the mask
-[img]https://i.imgur.com/0aR9ZrM.jpg[/img]
+![]([img]https://i.imgur.com/0aR9ZrM.jpg[/img]arset="utf-8"></script>)
 
 
 
