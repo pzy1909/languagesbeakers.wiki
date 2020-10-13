@@ -44,23 +44,10 @@ Then We will provide scripts and let our pariticipants follow the script to star
 ### Participants testing the necklace
 ![img](https://i.imgur.com/tj9uroc.jpg)
 
-### Task 2: Walkthrough and think aloud
-The walkthrough for the users mainly aims to test where might cause the confusion to the users. 
-
-Our team will give participants tasks that they need to complete in the prototype we sent to them. And they will tell us about what thay are thinking while they were interacting with the prototype.
-
-The three tasks:
-
-1.Start translating
-
-2.Choose the language  for traveling to Brisbane
-
-3.Increase the device output volume. 
-
-### Task 3: Interview
+### Task 2: Interview
 After participants testing our prototype. Our team asked them some questions in a short interview.
 
-The detailed process of questions and answers are recorded in another wiki article named Task1 interview record.
+The details of questions and answers are recorded in another wiki article named Part 1 Testing Process and Interview Record.
 
 ## Summarize
 From this part of the test, our group members collect feedbacks from all our interviewees and participamts.
@@ -88,4 +75,6 @@ Most users like this device and they also gave their opinions:
 a. wearing a necklace or earphone is much natural than other two devices;
 
 b. If we have a further design on devices such as make the device more fashion or good looking, they are willing to wear this device while communicating with foreigners.
+
+And when our team finished the part 2 of this test. We also will have a deeper analysis in our wiki article of part 2's research.
 
