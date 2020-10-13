@@ -37,8 +37,14 @@ Then We will provide scripts and let our pariticipants follow the script to star
 - (不用谢)
 
 ## The Photos During Test Process
-Participants testing the mask
+### Participants testing the mask
 ![img](https://i.imgur.com/0aR9ZrM.jpg)
+
+### Participants testing the electrical larynx
+![img](https://i.imgur.com/lEOVrxd.jpg)
+
+### Participants testing the necklace
+![img](https://i.imgur.com/tj9uroc.jpg)
 
 
  
@@ -65,7 +71,7 @@ b. When the weather is hot, wearing a mask is too hot and stuffy;
 
 c. When you visiting a beach or some place, wearing a mask seems too strange.
 
-## 2. The Hand-held throat sounder
+## 2. The Hand-held throat sounder(electrical larynx)
 Users also think this device is not suitable. The reason from most users are summarized as follow:
 
 a. That seems too strange. Use a device to resist your throat is too awkward;
