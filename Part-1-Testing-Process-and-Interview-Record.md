@@ -3,6 +3,7 @@
 Testers: Thank you for participating in the test. We are designing a device which can translate Chinese into other languages by letting users speak to it. The purpose of this test is to identify which kind of translation device can affect the least of natural communication feelings. The device we prepared includes masks, necklaces and electrical larynx. Due to the fact that we don’t actually have an electrical larynx, we need to use phones and pretend them as the larynx in the test. We will provide scripts and we need you two follow the script.
 
 (The subject 1 puts on the mask)
+
 And they do the role play according to our script...
 
 Testers: How do you feel about using the mask?
@@ -14,6 +15,7 @@ Subject 2: I could think she’s got sick.
 Testers: Thanks. Please try the larynx this time.
 
 (Subject 1 picks up the portable power station(larynx) and use it against her throat)
+
 And they do the role play according to our script...
 
 Testers: How do you feel about it?
@@ -27,6 +29,7 @@ Subject 2: Just feel wired. Totally unnatural.
 Testers: Thanks. Please try the necklace this time.
 
 (The subject 1 puts on the necklace)
+
 And they do the role play according to our script...
 
 Testers: How do you feel about it?
@@ -49,6 +52,7 @@ Testers: Thank you for participating in the test. We want to design out a device
 We will provide scripts and we need you two follow the script to start the role-play. The one who uses the device needs to speak the Chinese of each sentence and translate it into English. Then translate and whisper each reply as Chinese. We will test all three devices during the process.
 
 (The subject 1 puts on the mask)
+
 And they do the role play according to our script...
 
 Testers: How do you feel about using the mask to translate for you?
@@ -62,6 +66,7 @@ Testers: That makes sense. So let’s try the electronic larynx.
 Subject 1: Cool. 
 
 (Subject 1 picks up the portable power station(larynx) and use it against her throat)
+
 And they do the role play according to our script...
 
 Tester: How about this one?
@@ -73,6 +78,7 @@ Subject2: Yeah, her holding the stick to her throat makes me can’t stop laughi
 Testers: Hahah true. Alright, time to move on, please put on this necklace. It is difficult for us to find out an actual necklace so we made up one, here you are.
 
 (Subject 1 puts on the 'necklace')
+
 And they do the role play according to our script...
 
 Testers: Well done! What’s your opinion about this necklace?
@@ -93,6 +99,7 @@ Testers: Thank you for joining in the test. We want to design out a device which
 We will provide scripts and we need you two follow the script to start the role-play. The one who uses the device needs to speak the Chinese of each sentence and translate it into English. Then translate and whisper each reply as Chinese. We will test all three devices during the process.
 
 (The subject 1 puts on the mask)
+
 And they do the role play according to our script...
 
 Testers: How do you feel about the mask to be used as the device which assists you to translate?
@@ -112,6 +119,7 @@ Testers: Okay, could you please use the electronic larynx to have a conversation
 Subject 1 & Subject 2: No problems.
 
 (Subject 1 picks up the portable power station(larynx) and use it against her throat)
+
 And they do the role play according to our script...
 
 Testers: What’s your feeling about this one? 
@@ -137,6 +145,7 @@ Testers: Yeah.
 Subject 1: Okay.
 
 (Subject 1 puts on the necklace)
+
 And they do the role play according to our script...
 
 Testers: Time to ask some questions.
