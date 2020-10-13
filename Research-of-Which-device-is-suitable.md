@@ -65,7 +65,8 @@ The detailed process of questions and answers are recorded in another wiki artic
 From this part of the test, our group members collect feedbacks from all our interviewees and participamts.
 Then I have a summarize of their feelings about using three different kind of devices. That is about our participants' attitude to the divece and what reason they like or dislike it.
 
-## 1. The Mask
+## Summarize
+### 1. The Mask
 Most users do not like masks. According to their feedbacks, our group has a conclusion about their advices:
 
 a. It is difficult to catch the face and body language while wearing a mask during the communication;
@@ -74,14 +75,14 @@ b. When the weather is hot, wearing a mask is too hot and stuffy;
 
 c. When you visiting a beach or some place, wearing a mask seems too strange.
 
-## 2. The Hand-held throat sounder(electrical larynx)
+### 2. The Hand-held throat sounder(electrical larynx)
 Users also think this device is not suitable. The reason from most users are summarized as follow:
 
 a. That seems too strange. Use a device to resist your throat is too awkward;
 
 b. Use one hand to hold the device is too unconvenient;
 
-## 3. The necklace or Sport earphone
+### 3. The necklace or Sport earphone
 Most users like this device and they also gave their opinions:
 
 a. wearing a necklace or earphone is much natural than other two devices;
