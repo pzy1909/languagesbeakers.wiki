@@ -51,6 +51,10 @@ After the user tested our prototype. Our team asked them some questions in a sho
 
 The details of questions and answers are recorded in another wiki article named Part 2 Testing Process and Interview Record.
 
+## The Photos During Test Process
+### One user taking test online
+![img](https://i.imgur.com/13TEMnr.jpg)
+
 ## Summarize and Specific Analysis
 According to the result of both part 1 and part 2 Our team had a analysis on how to improve our product in the aspect of both device and interface.
 
