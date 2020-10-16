@@ -4,11 +4,13 @@ Chinese -- A
 Age: 20
 Gender: Male
 Mastered language: Chinese，English
+![](https://i.imgur.com/TmtGcrc.jpg)
 
 Japanese -- B 
 Age: 21
 Gender: Female
 Mastered language: Japanese，English
+![](https://i.imgur.com/ggOwGlM.jpg)
 
 ### Test Process
 `"Correct answer": I'm not sure, but I remember that the big mall in front should have`
@@ -60,11 +62,13 @@ Chinese -- C
 Age: 22
 Gender: Male
 Mastered language: Chinese，English
+![](https://i.imgur.com/BDKJmD1.jpg)
 
 Korean -- D
 Age: 20
 Gender: Male
 Mastered language: Korean，English
+![](https://i.imgur.com/Kbw2uAv.jpg)
 
 ### Test Process
 `"Correct answer": Go ahead and you will see a coffee bar, it’s over its right hand side.`
@@ -98,11 +102,13 @@ Chinese -- A
 Age: 20
 Gender: Male
 Mastered language: Chinese，English
+![](https://i.imgur.com/TmtGcrc.jpg)
 
 Korean -- D
 Age: 20
 Gender: Male
 Mastered language: Korean，English
+![](https://i.imgur.com/Kbw2uAv.jpg)
 
 ### Test Process
 `"Correct answer": I don't know how to describe it, let me take you there.`
