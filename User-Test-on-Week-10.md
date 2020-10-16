@@ -1,3 +1,5 @@
+### From week9 we change the device by user's need.
+![](https://i.imgur.com/RnOq8BP.jpg)
 ## Concept
 Through investigation and research, it is shown that most people‘s traveling is to check the guides written by tourists before or to listen to the suggestions of friends who have been there before. For most people, traveling can only be taking a snapshot of a famous place and tasting the famous local food.
 Language Sbeaker‘s concept is to promote people to communicate with locals when traveling, thereby increasing people's social activities during travel.
