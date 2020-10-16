@@ -1,0 +1,4 @@
+## Summary
+Through our three sets of tests, we got some results and suggestions. The result is very nice. Each group successfully completed the task and got a good communication experience. The suggestions we received are also crucial which will play an important role in our next version iteration. The needs of users are our iterative direction.
+
+In summary, our next iteration may focus on the user's interactive experience in the application, such as adding some dynamic effects, as well as the connection prompt sound as the user said. In addition, we will design a new feature that allows users to be motivated to communicate with people from other countries. So for the overall product, we need to solve a more difficult problem: how to let users know that the other party's conversation is over.
