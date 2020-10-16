@@ -5,28 +5,17 @@ Through collecting data from online web-pages, we found that Chinese people are 
 Most of the reasons given to us by the questionnaire are language barriers and a more common reason is that they do not have enough courage and self-confidence.
 In this regard, we decided to build a translation device to help people communicate normally. In addition, we referenced some applications and decided to display some encouraging words when the application was opened to encourage users.
 
+![](https://i.imgur.com/HylV7OE.jpg)
+![](https://i.imgur.com/qXqiXEF.jpg)
+![](https://i.imgur.com/rbFJqx1.jpg)
+![](https://i.imgur.com/8D0d4Ih.jpg)
+
 ## The Testing Approach
 In the previous test, we analyzed the results of the test and changed our device from a mask to a sports headset because most people prefer sports headsets. So our test equipment this time is sports headphones + application.
 The difference from the previous test is that our test this time will fit our concept and be more realistic. Therefore we chose to use “Scenario-based testing”.
 Scenario testing is a software testing activity that uses scenarios: hypothetical stories to help the tester work through a complex problem or test system.
 First of all, we got a problem that most people will encounter during travel is "where is the bathroom？". So we chose to use this question to simulate a scene for users. Through their communication and get answers.
 Before the test, we will give a "correct answer" of "where is the bathroom?". After the whole conversation, we check whether the answer that the user knows is consistent with the "correct answer" to determine whether the conversation is successful. If the conversation is successful then our devices are successful.
-![](https://i.imgur.com/wZI7kUF.jpg)
-![](https://i.imgur.com/LCagUdV.jpg)
-![](https://i.imgur.com/8p2m56O.jpg)
-![](https://i.imgur.com/jMRwSCH.jpg)
-![](https://i.imgur.com/r56NrNQ.jpg)
-![](https://i.imgur.com/rbcu9vR.jpg)
-![](https://i.imgur.com/ureoNe2.jpg)
-![](https://i.imgur.com/076Z0Lm.jpg)
-
-
-
-
-
-
-
-
 
 ## Test Plan
 First, we will invite one group of two people to test. One of them must be Chinese and the other team member must be someone who does not understand Chinese at all.
@@ -41,3 +30,13 @@ One group, two people. After completing their respective tasks, they will accept
 ### Task For People From Other Countries
 1. Make sure to get the "correct answer"
 2. Talk to the Chinese in front of you and give him/her the "correct answer".
+
+![](https://i.imgur.com/wZI7kUF.jpg)
+![](https://i.imgur.com/LCagUdV.jpg)
+![](https://i.imgur.com/8p2m56O.jpg)
+![](https://i.imgur.com/jMRwSCH.jpg)
+![](https://i.imgur.com/r56NrNQ.jpg)
+![](https://i.imgur.com/rbcu9vR.jpg)
+![](https://i.imgur.com/ureoNe2.jpg)
+![](https://i.imgur.com/076Z0Lm.jpg)
+
