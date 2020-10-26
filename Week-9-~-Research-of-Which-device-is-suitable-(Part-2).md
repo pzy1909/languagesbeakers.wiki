@@ -55,3 +55,5 @@ The details of questions and answers are recorded in another wiki article named 
 ### One user taking test online
 ![img](https://i.imgur.com/13TEMnr.jpg)
 
+The details of questions and answers are recorded in another wiki article:
+https://github.com/pzy1909/languagesbeakers/wiki/Week-9-~-Part-2-Testing-Process-and-Interview-Record
