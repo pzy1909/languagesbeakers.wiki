@@ -24,9 +24,9 @@ This is the concept picture of our sport earphone. The image also contain the il
 ## Summarize and Analysis
 The detailed analysis of our test have been recorded in this article:
 
-Analyse:https://github.com/pzy1909/languagesbeakers/wiki/Week-10-~-Test-Result-Analysis
+Analyse: https://github.com/pzy1909/languagesbeakers/wiki/Week-10-~-Test-Result-Analysis
 
-Summarize:https://github.com/pzy1909/languagesbeakers/wiki/Week-10-~-User-Test-Summary
+Summarize: https://github.com/pzy1909/languagesbeakers/wiki/Week-10-~-User-Test-Summary
 
 ### And here I summarize some main aspects of feedback from our users:
 1. Our users are satisfied with the earphone device. So finally our team choose the sport earphone as our device;
