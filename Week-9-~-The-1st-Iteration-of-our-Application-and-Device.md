@@ -16,7 +16,7 @@ After the background research, according to the research result, out team has th
 2. Users can gain travelling guidence from our app;
 3. Users can focus on the conversation so they neeedn't look down at theri mobile phone to get translation.
 
-Then after we finish our low fidelity prototype. We will do further test about our application and modify it.
+### Then after we finish our low fidelity prototype. Our team do a further test in week 9 about our application and modify it.
 
 ## The Iteration of device
 ### In our original idea, There are three different kind of candidate devices:
