@@ -35,5 +35,6 @@ Summarize: https://github.com/pzy1909/languagesbeakers/wiki/Week-10-~-User-Test-
 
 ## The Goal of our Next Iteration
 1. Continue to modify the interface of our application. Set a symbol to prompt users when the dialogue and the translation begin or end;
-2. Set a new function to stimulate the communication intererst of users.
+2. Set a new function to stimulate the communication intererst of users;
+3. The device, the sport earphone also need some improvement. There need a mini screen to show some interaction feedback.
 
