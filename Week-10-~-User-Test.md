@@ -1,11 +1,5 @@
 ### From week9 we change the device by user's need.
 ![](https://i.imgur.com/RnOq8BP.jpg)
-## Concept
-Through investigation and research, it is shown that most people‘s traveling is to check the guides written by tourists before or to listen to the suggestions of friends who have been there before. For most people, traveling can only be taking a snapshot of a famous place and tasting the famous local food.
-Language Sbeaker‘s concept is to promote people to communicate with locals when traveling, thereby increasing people's social activities during travel.
-Through collecting data from online web-pages, we found that Chinese people are the most touristy country in the world which creates the highest tourism economy. Therefore our target users are set as the Chinese population. For this group of people, we conducted further investigations on them by issuing questionnaires and interviews to determine what factors caused them to not communicate with foreigners during travel.
-Most of the reasons given to us by the questionnaire are language barriers and a more common reason is that they do not have enough courage and self-confidence.
-In this regard, we decided to build a translation device to help people communicate normally. In addition, we referenced some applications and decided to display some encouraging words when the application was opened to encourage users.
 
 ![](https://i.imgur.com/HylV7OE.jpg)
 ![](https://i.imgur.com/qXqiXEF.jpg)
