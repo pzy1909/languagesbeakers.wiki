@@ -23,7 +23,9 @@ This is the concept picture of our sport earphone. The image also contain the il
 
 ## Summarize and Analysis
 The detailed analysis of our test have been recorded in this article:
+
 Analyse:
+
 Summarize:
 
 ### And here I summarize some main aspects of feedback from our users:
