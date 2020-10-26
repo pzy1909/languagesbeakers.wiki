@@ -14,3 +14,7 @@ After the week 10's further research on users, our team has modified our applica
 ## The Iteration of device
 ### According to the feedback from week 10's research, our team has a improvement on our sport earphone.
 The specific modification was shown as followed image.
+
+![img](https://i.imgur.com/AGqOtuW.png)
+
+This time we add a mini screen on the earphone. It will show the current status of the application. It will prompt users when the trnaslation system prepared，when the dialogue begin and end and it will display the current target language (translate to what language). 
