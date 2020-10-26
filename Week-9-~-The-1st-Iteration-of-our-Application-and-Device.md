@@ -32,7 +32,7 @@ Here are some photos of the test process. The detailed testing process are also 
 
 ## Summarize and Analysis
 The detailed analysis of our test have been recorded in this article:
-https://github.com/pzy1909/languagesbeakers/wiki/Week-9-~-Research-of-Which-device-is-suitable-(Part-2)
+https://github.com/pzy1909/languagesbeakers/wiki/Week-9-~-Analysis-and-Summarize-after-the-test
 
 ### And here I summarize some main aspects of feedback from our users:
 1. The bottom menu is excess. Destination and setting menu are unmeaningful;
