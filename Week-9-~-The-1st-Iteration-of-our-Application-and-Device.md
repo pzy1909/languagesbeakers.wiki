@@ -34,7 +34,7 @@ Here are some photos of the test process. The detailed testing process are also 
 The detailed analysis of our test have been recorded in this article:
 https://github.com/pzy1909/languagesbeakers/wiki/Week-9-~-Research-of-Which-device-is-suitable-(Part-2)
 
-And here I summarize some main aspects of feedback from our users
+### And here I summarize some main aspects of feedback from our users:
 1. The bottom menu is excess. Destination and setting menu are unmeaningful;
 2. Too many manu branches so that some function can not be reached easily;
 3. It is embarassed to wear a mask or hold a electronic throat during the conversation. The necklace is better than other two devices but some male participants also think this is strange.
