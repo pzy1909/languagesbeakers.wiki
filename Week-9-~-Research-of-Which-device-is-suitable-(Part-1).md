@@ -47,7 +47,8 @@ Then We will provide scripts and let our pariticipants follow the script to star
 ### Task 2: Interview
 After participants testing our prototype. Our team asked them some questions in a short interview.
 
-The details of questions and answers are recorded in another wiki article named Part 1 Testing Process and Interview Record.
+The details of questions and answers are recorded in another wiki article:
+https://github.com/pzy1909/languagesbeakers/wiki/Week-9-~-Part-1-Testing-Process-and-Interview-Record
 
 
 
