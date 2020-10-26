@@ -19,7 +19,7 @@ After the background research, according to the research result, out team has th
 Then after we finish our low fidelity prototype. We will do further test about our application and modify it.
 
 ## The Iteration of device
-In our original idea, There are three different kind of candidate devices:
+### In our original idea, There are three different kind of candidate devices:
 1. The mask;
 2. The electronic throat;
 3. The necklace.
