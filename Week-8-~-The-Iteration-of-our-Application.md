@@ -9,4 +9,4 @@ According to the demands of our users, the initial application has these main fu
 3. Users can set the target language in setting menu. To choose which language they want to this app to translate;
 4. Users can login and manage their language package.
 
-Then after we finish our pow fidelity prototype. We will do further test about our application and modify it.
+Then after we finish our low fidelity prototype. We will do further test about our application and modify it.
