@@ -13,7 +13,7 @@ In this regard, we decided to build a translation device to help people communic
 ![](https://i.imgur.com/An6MzJn.png)
 ![](https://i.imgur.com/AgkT4p1.png)
 
-## Our team's Wiki contains four parts:
+## Our team's Wiki contains Five parts:
 ### Before Week 8
 ### Week 8
 ### Week 9
