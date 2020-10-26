@@ -1,4 +1,5 @@
-### After the background research, according to the research result, out team has the initial designing of our application.
+## The Iteration of application
+After the background research, according to the research result, out team has the initial designing of our application.
 
 ![img](https://i.imgur.com/JuYHA65.png)
 ![img](https://i.imgur.com/N1jGsho.png)
@@ -16,4 +17,18 @@
 3. Users can focus on the conversation so they neeedn't look down at theri mobile phone to get translation.
 
 Then after we finish our low fidelity prototype. We will do further test about our application and modify it.
+
+## The Iteration of device
+In our original idea, There are three different kind of candidate devices:
+1. The mask;
+2. The electronic throat;
+3. The necklace.
+
+These devices are used to as a sound receiver and users can interact with our application by press the button or do some operation on these devices. Our team use a test to check which device is suitable. And we will use the test result to do the analysis and do the next iteration.
+
+Here are some photos of the test process. The detailed testing process are also recorded in week 9's other wiki articles.
+
+![img](https://i.imgur.com/snXQqpa.png)
+
+
 
