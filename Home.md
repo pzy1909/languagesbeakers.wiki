@@ -8,10 +8,10 @@ Through collecting data from online web-pages, we found that Chinese people are 
 Most of the reasons given to us by the questionnaire are language barriers and a more common reason is that they do not have enough courage and self-confidence.
 In this regard, we decided to build a translation device to help people communicate normally. In addition, we referenced some applications and decided to display some encouraging words when the application was opened to encourage users.
 
-![](https://i.imgur.com/HylV7OE.jpg)
-![](https://i.imgur.com/qXqiXEF.jpg)
-![](https://i.imgur.com/rbFJqx1.jpg)
-![](https://i.imgur.com/8D0d4Ih.jpg)
+![](https://i.imgur.com/04Qsu75.png)
+![](https://i.imgur.com/aHYBQCx.png)
+![](https://i.imgur.com/An6MzJn.png)
+![](https://i.imgur.com/AgkT4p1.png)
 
 ## Our team's Wiki contains two parts:
 **First** is about **the analysis of our research data**. Including the identification of users' demand and target users and so on.
