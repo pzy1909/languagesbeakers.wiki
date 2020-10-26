@@ -10,7 +10,7 @@ After the week 9's research, our team has modified our application according to 
 3. Put the function of setting hearing and speaking vloumn in the main page;
 4. The avatar icon in the main page will indicate which language is current used.
 
-Then after we finish our medium fidelity prototype. We will do further test about our application and have more modification.
+After we finish our medium fidelity prototype. We will do further test about our application and have more modification.
 
 ## The Iteration of device
 ### According to the feedback from week 9's research, our group decide to use a sport earphone as our device.
@@ -18,3 +18,20 @@ Then after we finish our medium fidelity prototype. We will do further test abou
 This is the concept picture of our sport earphone. The image also contain the illustration of our device.
 
 ![img](https://i.imgur.com/AGqOtuW.png)
+
+### Then after we finish our medium fidelity prototype. Our team do a further user test in week 10.
+
+## Summarize and Analysis
+The detailed analysis of our test have been recorded in this article:
+Analyse:
+Summarize:
+
+### And here I summarize some main aspects of feedback from our users:
+1. Our users are satisfied with the earphone device. So finally our team choose the sport earphone as our device;
+2. There need a prompt when the dialog begin and end. The mark or symbol of when the user start or stop speaking and when the translation begin and end is not clear enough;
+3. The purpose of our team to develop this application is to stimullate the interest of users to communicate with foreigners. But users cannot feel encourage while they using the application. So there need a new function to stimulate their interest.
+
+## The Goal of our Next Iteration
+1. Continue to modify the interface of our application. Set a symbol to prompt users when the dialogue and the translation begin or end;
+2. Set a new function to stimulate the communication intererst of users.
+
