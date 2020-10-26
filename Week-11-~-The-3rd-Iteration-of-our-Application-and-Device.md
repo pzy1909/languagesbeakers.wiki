@@ -4,6 +4,7 @@ After the week 10's further research on users, our team has modified our applica
 ![img](https://i.imgur.com/T0sJr0o.png)
 ![img](https://i.imgur.com/gZHBFWY.png)
 ![img](https://i.imgur.com/F5mrSyD.png)
+![img](https://i.imgur.com/jrjCUio.png)
 ![img](https://i.imgur.com/urQ2A17.png)
 
 ### The main change of this iteration:
