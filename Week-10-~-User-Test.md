@@ -1,11 +1,6 @@
 ### From week9 we change the device by user's need.
 ![](https://i.imgur.com/RnOq8BP.jpg)
 
-![](https://i.imgur.com/HylV7OE.jpg)
-![](https://i.imgur.com/qXqiXEF.jpg)
-![](https://i.imgur.com/rbFJqx1.jpg)
-![](https://i.imgur.com/8D0d4Ih.jpg)
-
 ## The Testing Approach
 In the previous test, we analyzed the results of the test and changed our device from a mask to a sports headset because most people prefer sports headsets. So our test equipment this time is sports headphones + application.
 The difference from the previous test is that our test this time will fit our concept and be more realistic. Therefore we chose to use “Scenario-based testing”.
