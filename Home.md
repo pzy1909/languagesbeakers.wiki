@@ -13,6 +13,9 @@ In this regard, we decided to build a translation device to help people communic
 ![](https://i.imgur.com/An6MzJn.png)
 ![](https://i.imgur.com/AgkT4p1.png)
 
-## Our team's Wiki contains two parts:
-**First** is about **the analysis of our research data**. Including the identification of users' demand and target users and so on.
-**Second** is about our **prototype**. Our team will update the wiki as the developing of our prototype.
+## Our team's Wiki contains four parts:
+### Before Week 8
+### Week 8
+### Week 9
+### Week 10
+### Week 11
