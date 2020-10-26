@@ -17,7 +17,7 @@ After we finish our medium fidelity prototype. We will do further test about our
 
 This is the concept picture of our sport earphone. The image also contain the illustration of our device.
 
-![img](https://i.imgur.com/AGqOtuW.png)
+![img](https://i.imgur.com/KYeFV9V.png)
 
 ### Then after we finish our medium fidelity prototype. Our team do a further user test in week 10.
 
