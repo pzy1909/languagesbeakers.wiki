@@ -2,7 +2,7 @@
 After the week 9's research, our team has modified our application according to the research result.
 
 ![img](https://i.imgur.com/Ef1uSET.png)
-![img](https://i.imgur.com/KTNufpF.png) ![img](https://i.imgur.com/NBLSTa7.png)
+![img](https://i.imgur.com/KTNufpF.png) ![img](https://i.imgur.com/hPsMwzm.png)
 
 ### The main change of this iteration:
 1. Our team delete the bottom menu and put all functions in the main page;
