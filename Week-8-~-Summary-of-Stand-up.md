@@ -9,6 +9,6 @@ After the stand-up in week 8's studio, according to the feedback from our tutors
 
 4. The concept of our project should have a further optimize.
 
-### According to these advices, our team will do further tests in week 9 and we will record the whole process of our tests in the wiki of week 9. Meanwhile, we will also have a further iteration in week 9. It will also recorded in week 9's wiki.
+### According to these advices, our team will do further tests in week 9. Meanwhile, we will also have a further iteration in week 9. Our team will detailed record the whole process of our tests and iteration in week 9's wiki.
 
  
