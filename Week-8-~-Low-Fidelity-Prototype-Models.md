@@ -1,4 +1,4 @@
-## _Thought the interviews and survey, we get some information from users. Also after analyzed the data, we got their needs._
+## Thought the interviews and survey, we get some information from users. Also after analyzed the data, we got their needs._
 
 ### 1. Natural communication
 People want to have natural communication with others. In today's social communication, if they want to talk with foreign people, a large number of them should use google translate which is translating in word on the phone.
