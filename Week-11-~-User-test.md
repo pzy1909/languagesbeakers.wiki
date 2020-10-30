@@ -27,3 +27,5 @@ Try to talk to the Chinese in front of him smoothly.
 
 ### The detailed testing process are recorded in another wiki article:
 
+https://github.com/pzy1909/languagesbeakers/wiki/Week-11-~-Test-process
+
