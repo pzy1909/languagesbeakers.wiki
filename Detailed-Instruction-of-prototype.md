@@ -29,4 +29,4 @@
 
 ## Step 8 To see your achievement of using this application, select honour wall option in menu
 
-![img](https://i.imgur.com/z4Ozf4d.png) ![img](https://i.imgur.com/ePA9W58.png)
+![img](https://i.imgur.com/z4Ozf4d.png)
