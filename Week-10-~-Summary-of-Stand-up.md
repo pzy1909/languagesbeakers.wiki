@@ -6,7 +6,7 @@ Our application lack some interaction. For example, when users start and stop ta
 ### Some tutors' advice
 During the process we talk to our tutors, they mentioned a kind of microphone which can adjust the tone by voice control. That gave us a inspiration that using a system like siri to control our application. So that we will modify our device, to add something on it to show the status. And this new part can control by the user by their voice and touch. So our team have deisgned a sketch after the studio. Which is add a small screen on our earphone to show the translation situation and give feedback to users.
 
-![img](https://i.imgur.com/mLqzzTE.png)
+![img](https://i.imgur.com/SFeEfAj.png)
 ![img](https://i.imgur.com/j0IDN1u.png)
 
 ### According to these advices, our team will do further tests in week 11. Meanwhile, we will also have a further iteration in week 11. All details are recorded in the week 11's wiki articles.
