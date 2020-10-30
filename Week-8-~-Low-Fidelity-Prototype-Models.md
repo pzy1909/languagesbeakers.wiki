@@ -1,4 +1,4 @@
-## Thought the interviews and survey, we get some information from users. Also after analyzed the data, we got their needs._
+## Thought the interviews and survey, we get some information from users. Also after analyzed the data, we got their needs.
 
 ### 1. Natural communication
 People want to have natural communication with others. In today's social communication, if they want to talk with foreign people, a large number of them should use google translate which is translating in word on the phone.
@@ -29,7 +29,7 @@ So we have to establish a concept for users that this is normal, please don't be
 There is a solution to solve this problem.
    a. Courage wallpaper
 
-## _Now we have some functions and we start to design an application with a mask._
+## Now we have some functions and we start to design an application with a mask.
 
 ### Application
 
