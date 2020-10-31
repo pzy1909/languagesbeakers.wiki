@@ -15,6 +15,7 @@ In this regard, we decided to build a translation device to help people communic
 
 ## Our team's Wiki contains Five parts:
 ### Before Week 8
+according to the our research and tutors feedback before week 8, our team modified our design concpet. The modified design concept have already shown in this article. We also put some test result before week 8 in our github. They all recorded in our wiki.
 ### Week 8
 ### Week 9
 ### Week 10
